@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "292612086464",
+    "project_id": "hulma-hulam",
+    "storage_bucket": "hulma-hulam.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292612086464:android:2e33df97f9fcf408276b25",
+        "android_client_info": {
+          "package_name": "com.example.hulma_hulam"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "292612086464-0mre8t2rh7mbb9mciu7p7kj7q92ogm8f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA66Dd0AVGYRSd4ysDbJsh9XsAPGWcjATw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "292612086464-0mre8t2rh7mbb9mciu7p7kj7q92ogm8f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "292612086464-hohtlgf7c7o3tq7iif2ajmge5mj163d6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.hulmaHulam"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
